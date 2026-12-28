@@ -2,11 +2,13 @@
 
 **Know what sold, what's left and who paid.**
 
-StoreBaze keeps your shop's sales, stock and payments on your Android phone, so you don't have to add up the book every evening.
+StoreBaze keeps your shop's sales, stock and payments on your Android phone and Windows computer, so you don't have to add up the book every evening.
 
 ### [⬇ Download StoreBaze for Android](https://github.com/nelson-8031/StoreBazeAppHub/releases/latest/download/storebaze.apk)
 
-This link always gives you the newest version. See [all versions](https://github.com/nelson-8031/StoreBazeAppHub/releases).
+### [⬇ Download StoreBaze for Windows](https://github.com/nelson-8031/StoreBazeAppHub/releases/latest/download/StoreBaze-Setup.exe)
+
+These links always give you the newest version. See [all versions](https://github.com/nelson-8031/StoreBazeAppHub/releases).
 
 ## What it does
 
@@ -14,23 +16,31 @@ This link always gives you the newest version. See [all versions](https://github
 - **Receipts and reports:** print a receipt or share a PDF report.
 - **Stock:** set the lowest number you want on the shelf, and StoreBaze marks a product as low when it falls to it.
 - **Payments:** record till, paybill, cash, card and credit sales, or split one sale between two ways of paying.
+- **M-Pesa prompts:** send a prompt to the customer's phone and see at once whether they paid.
 - **Staff:** invite attendants with a code that works once. Each sale shows who served it, and you decide who is an admin.
+- **Your way of working:** put shortcuts on the home page, choose your colours, and on Windows open pages in separate windows.
 - **Local units:** sell in units used in Kenya, such as debe, gorogoro and mzinga.
 
 ## What you need
 
-- An Android phone or tablet with Android 7.0 or newer
+- An Android phone or tablet with Android 7.0 or newer, or a computer with Windows 10 or 11 (64-bit)
 - At least 200 MB of free space
 - A Google account to sign in
 - Internet to sign in and to save records online
 
-## How to install
+## How to install on Android
 
 1. Open this page on your Android phone and tap **Download StoreBaze for Android**. If the browser asks about the file, choose to keep it.
 2. Open `storebaze.apk` from your notifications or your Downloads folder.
 3. If Android blocks it, tap **Settings**, turn on **Allow from this source**, then go back. The wording differs slightly between phones.
 4. Tap **Install**, then **Open**.
 5. Register your business, or join one with the code your admin gave you.
+
+## How to install on Windows
+
+1. Download `StoreBaze-Setup.exe` and open it.
+2. If Windows shows "Windows protected your PC", click **More info**, then **Run anyway**. Only do this if you downloaded the file from this page or the StoreBaze website.
+3. StoreBaze installs by itself and opens when it is ready. You find it on your desktop and in the Start menu.
 
 ## How to update
 
@@ -48,7 +58,7 @@ Check your Android version and free space. Then delete the file and download it 
 If the connection drops, you can still see the last sales and stock that were loaded. You need internet to sign in and to save records online.
 
 **Can I use it on an iPhone?**
-No. StoreBaze is only for Android at the moment.
+No. StoreBaze is for Android and Windows at the moment.
 
 **How do my staff get in?**
 They install the same app. An admin sends each person an invite code, which works once and expires after 48 hours.

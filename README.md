@@ -16,7 +16,8 @@ These links always give you the newest version. See [all versions](https://githu
 - **Receipts and reports:** print a receipt or share a PDF report.
 - **Stock:** set the lowest number you want on the shelf, and StoreBaze marks a product as low when it falls to it.
 - **Payments:** record till, paybill, cash, card and credit sales, or split one sale between two ways of paying.
-- **M-Pesa prompts:** send a prompt to the customer's phone and see at once whether they paid.
+- **M-Pesa prompts:** send a prompt to the customer's phone and see at once whether they paid. The money can go to your bank, till or paybill once StoreBaze has approved it.
+- **Neli, your helper:** type or say what you want, such as "Add 2 750ml of Captain Morgan". You check the card and press Submit.
 - **Staff:** invite attendants with a code that works once. Each sale shows who served it, and you decide who is an admin.
 - **Your way of working:** hold the app icon on Android for quick selling, choose your colours, and on Windows open pages in separate windows.
 - **Support chat:** an admin can write to the StoreBaze team from inside the app.

@@ -18,7 +18,7 @@ These links always give you the newest version. See [all versions](https://githu
 - **Payments:** record till, paybill, cash, card and credit sales, or split one sale between two ways of paying.
 - **M-Pesa prompts:** send a prompt to the customer's phone and see at once whether they paid.
 - **Staff:** invite attendants with a code that works once. Each sale shows who served it, and you decide who is an admin.
-- **Your way of working:** put shortcuts on the home page, choose your colours, and on Windows open pages in separate windows.
+- **Your way of working:** hold the app icon on Android for quick selling, choose your colours, and on Windows open pages in separate windows.
 - **Support chat:** an admin can write to the StoreBaze team from inside the app.
 - **Local units:** sell in units used in Kenya, such as debe, gorogoro and mzinga.
 

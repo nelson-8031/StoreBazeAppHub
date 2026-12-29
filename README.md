@@ -19,7 +19,16 @@ These links always give you the newest version. See [all versions](https://githu
 - **M-Pesa prompts:** send a prompt to the customer's phone and see at once whether they paid.
 - **Staff:** invite attendants with a code that works once. Each sale shows who served it, and you decide who is an admin.
 - **Your way of working:** put shortcuts on the home page, choose your colours, and on Windows open pages in separate windows.
+- **Support chat:** an admin can write to the StoreBaze team from inside the app.
 - **Local units:** sell in units used in Kenya, such as debe, gorogoro and mzinga.
+
+## What it costs
+
+| Plan | Price | For |
+| --- | --- | --- |
+| Free trial | 3 weeks free | 1 admin and 1 user |
+| Monthly | KSh 1,000 a month | As many people as you need |
+| Yearly | KSh 750 a month, paid as KSh 9,000 once a year | As many people as you need |
 
 ## What you need
 
